@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="st_primary">#4F46E5</color>
+    <color name="st_on_primary">#FFFFFF</color>
+    <color name="st_primary_container">#E0E7FF</color>
+    <color name="st_on_primary_container">#1E1B4B</color>
+    <color name="st_bg">#F4F5FB</color>
+    <color name="st_card">#FFFFFF</color>
+    <color name="st_stroke">#E3E5F0</color>
+    <color name="st_ok">#15803D</color>
+    <color name="st_bad">#DC2626</color>
+</resources>

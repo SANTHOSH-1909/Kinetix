@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_desc">Lets Kinetix run actions you choose (screenshot, lock screen, open notifications, copy text from screen) when you shake or tap your phone. Screen content is only read when you run the copy-text action, and it never leaves your phone.</string>
+    <!-- TODO: put your own GitHub repo link here -->
+    <string name="github_url">https://github.com/YOUR_USERNAME/Kinetix</string>
+</resources>

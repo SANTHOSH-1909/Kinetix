@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/st_bg" android:fillViewport="true" android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <ImageView android:layout_width="60dp" android:layout_height="60dp" android:src="@mipmap/ic_launcher"
+        android:contentDescription="Kinetix logo"/>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginStart="14dp">
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kinetix"
+          android:textSize="28sp" android:textStyle="bold"/>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+          android:text="Gesture shortcuts for your phone" android:textSize="14sp"
+          android:textColor="?android:attr/textColorSecondary"/>
+    </LinearLayout>
+  </LinearLayout>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    app:cardBackgroundColor="@color/st_primary_container" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tvMasterTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="@color/st_on_primary_container"/>
+        <TextView android:id="@+id/tvMasterSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="14sp" android:textColor="@color/st_on_primary_container"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swService"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    app:cardBackgroundColor="@color/st_card" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/st_stroke" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SHAKE" android:textColor="@color/st_primary" android:textSize="12sp"
+        android:textStyle="bold" android:letterSpacing="0.12"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shake gesture" android:textSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Two quick, firm shakes"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swShake"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:text="Sensitivity" android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+    <com.google.android.material.slider.Slider android:id="@+id/sbShake"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:valueFrom="0" android:valueTo="100" android:stepSize="1"/>
+    <LinearLayout android:id="@+id/rowShake" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="6dp"
+        android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+        android:paddingTop="8dp" android:paddingBottom="8dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Action"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+        <TextView android:id="@+id/tvShakeAction" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/st_primary"/>
+      </LinearLayout>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›"
+          android:textSize="26sp" android:textColor="?android:attr/textColorSecondary"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    app:cardBackgroundColor="@color/st_card" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/st_stroke" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="BACK TAP" android:textColor="@color/st_primary" android:textSize="12sp"
+        android:textStyle="bold" android:letterSpacing="0.12"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Back-tap gestures" android:textSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap the back of the phone 2 or 3 times"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swTap"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:text="Sensitivity" android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+    <com.google.android.material.slider.Slider android:id="@+id/sbTap"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:valueFrom="0" android:valueTo="100" android:stepSize="1"/>
+    <LinearLayout android:id="@+id/rowDouble" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="6dp"
+        android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+        android:paddingTop="8dp" android:paddingBottom="8dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Double tap does"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+        <TextView android:id="@+id/tvDoubleAction" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/st_primary"/>
+      </LinearLayout>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›"
+          android:textSize="26sp" android:textColor="?android:attr/textColorSecondary"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/rowTriple" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="6dp"
+        android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+        android:paddingTop="8dp" android:paddingBottom="8dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Triple tap does"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+        <TextView android:id="@+id/tvTripleAction" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/st_primary"/>
+      </LinearLayout>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›"
+          android:textSize="26sp" android:textColor="?android:attr/textColorSecondary"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    app:cardBackgroundColor="@color/st_card" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/st_stroke" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="OPTIONS" android:textColor="@color/st_primary" android:textSize="12sp"
+        android:textStyle="bold" android:letterSpacing="0.12"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pocket guard" android:textSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ignore gestures while the phone is covered (pocket/bag)"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swPocket"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Work with screen off" android:textSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keeps the CPU awake. Uses more battery"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swAwake"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vibrate on trigger" android:textSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A short buzz confirms the gesture"
+            android:textSize="13sp" android:textColor="?android:attr/textColorSecondary"/>
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swVibrate"
+          android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    app:cardBackgroundColor="@color/st_card" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/st_stroke" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SETUP" android:textColor="@color/st_primary" android:textSize="12sp"
+        android:textStyle="bold" android:letterSpacing="0.12"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Accessibility" android:textSize="16sp"/>
+        <TextView android:id="@+id/stAcc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+      </LinearLayout>
+      <Button android:id="@+id/btnAccessibility" style="@style/Widget.Material3.Button.TonalButton"
+          android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Open"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Display over other apps" android:textSize="16sp"/>
+        <TextView android:id="@+id/stOverlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+      </LinearLayout>
+      <Button android:id="@+id/btnOverlay" style="@style/Widget.Material3.Button.TonalButton"
+          android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Open"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Battery" android:textSize="16sp"/>
+        <TextView android:id="@+id/stBattery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+      </LinearLayout>
+      <Button android:id="@+id/btnBattery" style="@style/Widget.Material3.Button.TonalButton"
+          android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Open"/>
+    </LinearLayout>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    app:cardBackgroundColor="@color/st_card" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/st_stroke" app:strokeWidth="1dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="18dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="TEST &amp; TUNE" android:textColor="@color/st_primary" android:textSize="12sp"
+        android:textStyle="bold" android:letterSpacing="0.12"/>
+    <Button android:id="@+id/btnTestTorch" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Test flashlight now"/>
+    <Button android:id="@+id/btnTestDouble" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Run my double-tap action now"/>
+    <TextView android:id="@+id/tvLive" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textSize="14sp" android:fontFamily="monospace"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:text="Shake or tap the phone and watch the numbers. Move a slider right if your gesture reads lower than needed."
+        android:textSize="12sp" android:textColor="?android:attr/textColorSecondary"/>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+  <TextView android:id="@+id/tvVersion" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:layout_marginTop="20dp" android:gravity="center" android:textSize="12sp"
+      android:textColor="?android:attr/textColorSecondary"/>
+</LinearLayout>
+</ScrollView>
