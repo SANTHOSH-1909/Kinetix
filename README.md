@@ -70,10 +70,6 @@ Shake, double-tap or triple-tap the back of your phone to toggle the flashlight,
 |---|---|
 | ![Setup](docs/screenshots/setup.png) | ![Tune](docs/screenshots/tune.png) |
 
-| Dark mode | Quick Settings tile |
-|---|---|
-| ![Dark](docs/screenshots/dark.png) | ![Tile](docs/screenshots/tile.png) |
-
 ## How it works
 
 ```
